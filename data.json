@@ -1,0 +1,6 @@
+[
+  { "id": 1, "item": "Laptop", "status": "Available" },
+  { "id": 2, "item": "Monitor", "status": "Available" },
+  { "id": 3, "item": "Keyboard", "status": "In Use" },
+  { "id": 4, "item": "Mouse", "status": "Available" }
+]
