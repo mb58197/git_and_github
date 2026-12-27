@@ -5,7 +5,7 @@ from pymongo.errors import PyMongoError
 app = Flask(__name__)
 
 # Replace with your actual MongoDB Atlas connection string
-MONGO_URI = "mongodb+srv://meghnabekal_db_user:mb58197git@cluster0.wkinwms.mongodb.net/?retryWrites=true&w=majority"
+MONGO_URI = "mongodb+srv://<db_user_name>:<password>git@cluster0.wkinwms.mongodb.net/?retryWrites=true&w=majority"
 
 # Connect to MongoDB Atlas (5-second timeout so errors surface quickly)
 client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
